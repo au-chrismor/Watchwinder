@@ -5,7 +5,7 @@ I love my mechanical watches, but I don't always get to wear them so they end up
 
 ## What you need
 
-1.  An Arduino:  Any modle which can directly drive an MG996R type servo motor.
+1.  An Arduino:  Any model which can directly drive an MG996R type servo motor.  A Uno or Nano are logical choices.
 2.  An MG996R Servo Motor.  This will handle most mechanical watches without any problem
 
 ## Mechanical Bits
