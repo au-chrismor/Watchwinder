@@ -12,3 +12,5 @@ I love my mechanical watches, but I don't always get to wear them so they end up
 
 I am leaving this up to you.  You will need to make a holder for the watch so that the centre line of rotation goes through the middle of the watch face.  A small piece of PVC pipe and still foam will do this for you.
 
+You should also use the demo servo code to calibrate the Servo for 90-degrees.  Arrange everything so that in this position, the watch is in the normal upright position.
+
